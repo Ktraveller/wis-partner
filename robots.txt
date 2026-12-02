@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wis-partner.onrender.com/sitemap.xml
+Sitemap: https://westationeriespartner.onrender.com/sitemap.xml
